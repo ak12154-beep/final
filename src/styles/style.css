@@ -1,0 +1,45 @@
+.app-title{
+    text-align: center;
+    font-size: 50px;
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.contact-field{
+    background-color: rgb(189, 134, 241);
+    font-size: 25px;
+    border-radius: 8px;
+}
+
+.contact-add-btn{
+    font-size: 25px;
+    border-radius: 8px;
+    background-color: rgb(189, 134, 241);
+    transition: 1ms ;
+}
+.contact-add-btn:hover{
+    background-color: rgb(151, 53, 243);
+}
+.contact{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+.contact-items{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.contact-item-field{
+    font-size: 25px;
+}
+
